@@ -173,6 +173,15 @@ private fun BoxScope.UI(
             ) {
                 onEvent(SettingsEvent.ExchangeRates)
             }
+            SpacerVer(height = 12.dp)
+            IvyButton(
+                modifier = Modifier.padding(horizontal = 16.dp),
+                size = ButtonSize.Big, visibility = Visibility.Medium,
+                feeling = Feeling.Positive, text = stringResource(R.string.import_from_sms),
+                icon = null
+            ) {
+                onEvent(SettingsEvent.ImportFromSms)
+            }
         }
         item {
             SpacerVer(height = 24.dp)

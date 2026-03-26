@@ -126,6 +126,7 @@ class SettingsViewModel @Inject constructor(
             SettingsEvent.NukeAccCache -> {
                 nukeAccountCacheAct(Unit)
             }
+            SettingsEvent.ImportFromSms -> handleImportFromSms()
 
             is SettingsEvent.BackupData -> handleBackupData(event)
         }
@@ -165,6 +166,10 @@ class SettingsViewModel @Inject constructor(
 
     private fun handleAddFrame() {
         navigator.navigate(Destination.addFrame.destination(Unit))
+    }
+
+    private fun handleImportFromSms() {
+        navigator.navigate(Destination.smsParser.destination(Unit))
     }
 
 
