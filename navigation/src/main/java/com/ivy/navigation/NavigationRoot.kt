@@ -13,6 +13,7 @@ import com.ivy.navigation.destinations.main.Home
 import com.ivy.navigation.destinations.main.MoreMenu
 import com.ivy.navigation.destinations.other.AddFrame
 import com.ivy.navigation.destinations.other.ExchangeRate
+import com.ivy.navigation.destinations.other.SmsParser
 import com.ivy.navigation.destinations.settings.Settings
 import com.ivy.navigation.graph.*
 import kotlinx.coroutines.flow.collectLatest
@@ -30,6 +31,7 @@ fun NavigationRoot(
     addFrame: @Composable () -> Unit,
     importBackup: @Composable () -> Unit,
     exchangeRates: @Composable () -> Unit,
+    smsParser: @Composable () -> Unit,
     debugScreens: DebugScreens
 ) {
     val navController = rememberNavController()
@@ -74,6 +76,9 @@ fun NavigationRoot(
         }
         composable(ExchangeRate.route) {
             exchangeRates()
+        }
+        composable(SmsParser.route) {
+            smsParser()
         }
     }
 }

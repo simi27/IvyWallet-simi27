@@ -24,6 +24,9 @@
     <!-- Required for notifications on Android 13+ -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- Required to read SMS messages for automatic transaction import -->
+    <uses-permission android:name="android.permission.READ_SMS" />
+
     <uses-permission android:name="com.android.vending.BILLING" />
 
     <application

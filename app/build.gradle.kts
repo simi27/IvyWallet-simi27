@@ -164,6 +164,7 @@ dependencies {
     implementation(project(":photo-frame"))
     implementation(project(":backup:api"))
     implementation(project(":exchange-rates"))
+    implementation(project(":sms-parser"))
 
     Hilt()
 

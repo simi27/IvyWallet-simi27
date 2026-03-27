@@ -103,6 +103,7 @@
     <string name="import_old_data_in_progress">Importing…</string>
     <string name="languages">Languages</string>
     <string name="exchange_rates">Exchange rates</string>
+    <string name="import_from_sms">Import from SMS</string>
     <string name="data_risk_warning">"DANGER ZONE!!! Mounting the Google Drive may corrupt your data! Do at your own risk!"</string>
     <string name="mount_drive">Mount drive</string>
     <string name="drive_mounted">Mounted, create dummy file</string>

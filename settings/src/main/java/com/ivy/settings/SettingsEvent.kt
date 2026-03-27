@@ -19,6 +19,8 @@ sealed interface SettingsEvent {
     object NukeAccCache : SettingsEvent
     object ExchangeRates : SettingsEvent
 
+    object ImportFromSms : SettingsEvent
+
     data class BackupData(val backupLocation: Uri) : SettingsEvent
 }
 

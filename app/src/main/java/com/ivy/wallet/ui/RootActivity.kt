@@ -58,6 +58,7 @@ import com.ivy.navigation.graph.OnboardingScreens
 import com.ivy.navigation.graph.TransactionScreens
 import com.ivy.onboarding.screen.debug.OnboardingDebug
 import com.ivy.photo.frame.AddFrameScreen
+import com.ivy.smsparser.SmsParserScreen
 import com.ivy.resources.R
 import com.ivy.settings.SettingsScreen
 import com.ivy.transaction.create.transfer.NewTransferScreen
@@ -179,6 +180,7 @@ class RootActivity : AppCompatActivity(), RootScreen {
             addFrame = { AddFrameScreen() },
             importBackup = { ImportBackupScreen() },
             exchangeRates = { ExchangeRatesScreen() },
+            smsParser = { SmsParserScreen() },
             debugScreens = DebugScreens(
                 test = { TestScreen() }
             )
